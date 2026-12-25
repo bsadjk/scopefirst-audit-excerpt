@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bug Bounty EV Calculator / 赏金EV计算器 — ScopeFirst</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.5;color:#111;background:#fff}
+label{display:block;margin:12px 0 4px;font-weight:600}input,select{width:100%;padding:9px;box-sizing:border-box}
+button{margin-top:16px;padding:11px 22px;font-size:16px;cursor:pointer}#out{margin-top:20px;padding:16px;border:2px solid #111;border-radius:10px;display:none}
+.big{font-size:30px;font-weight:800}.muted{color:#555} @media(prefers-color-scheme:dark){body{background:#111;color:#eee}#out{border-color:#eee}}</style></head>
+<body><h1>Bug Bounty EV Calculator<br>赏金 EV 计算器</h1>
+<p class="muted">Headline maximum never enters EV. / 标题上限永不进 EV。Authorized targets only. / 仅授权目标。</p>
+<label>Headline max USD (ignored) / 标题上限（忽略）</label><input id="headline" type="number" value="50000">
+<label>Testable-tier up-to USD / 可测档位上限 *</label><input id="tier" type="number" value="500">
+<label>Period cap USD (0 = none) / 周期封顶（0=无）</label><input id="cap" type="number" value="1000">
+<label>Reachable pool USD (0 = none/unknown) / 可达奖池（0=无/未知）</label><input id="pool" type="number" value="0">
+<label>Discretion discount / 裁量折扣</label><select id="disc">
+<option value="0.3">0.3 — sole discretion, no payout history / 全裁量无付款史</option>
+<option value="0.5">0.5 — discretion, some history / 裁量有付款史</option>
+<option value="0.7" selected>0.7 — tier table + payout history / 有档位表+付款史</option>
+<option value="0.9">0.9 — fixed table, reliable payer / 固定表可靠付款</option></select>
+<label>Eligibility gate / 资格门</label><select id="gate"><option value="pass">Pass / 通过</option>
+<option value="unclear">Unclear / 不清</option><option value="fail">Fail / 不过</option></select>
+<label>Known/dedup check / known去重</label><select id="known"><option value="clear">Clear / 已查清</option>
+<option value="unclear">Unclear / 未查清</option><option value="dup">Known/duplicate / 已知重复</option></select>
+<button onclick="calc()">Calculate / 计算</button>
+<div id="out"></div>
+<p class="muted">Formula: amount = min(testable tier, period cap, reachable pool); EV = amount × discount.
+Bands are a planning heuristic, not an earnings promise. Verify scope/KYC/payout on the official page with a date.
+公式如上；分档仅规划启发，非收益承诺。范围/KYC/收款回官方页核实并记日期。</p>
+<p>Free excerpt & templates: <a href="https://github.com/bsadjk/scopefirst-audit-excerpt">github.com/bsadjk/scopefirst-audit-excerpt</a><br>
+Full 12-skill pack $29: <a href="https://9840304329313.gumroad.com/l/uhjdtj">Gumroad</a></p>
+<script>
+function calc(){const v=id=>parseFloat(document.getElementById(id).value)||0;
+let parts=[v('tier')]; if(v('cap')>0)parts.push(v('cap')); if(v('pool')>0)parts.push(v('pool'));
+let amount=Math.min(...parts), ev=amount*v('disc'), gate=document.getElementById('gate').value,
+known=document.getElementById('known').value, verdict, why;
+if(gate==='fail'||known==='dup'){verdict='STOP / 停';why='Gate failed or known duplicate. / 资格不过或已知重复。';}
+else if(gate==='unclear'||known==='unclear'){verdict='HOLD / 挂起';why='Unclear = do not open until verified on official page. / 不清不开，先回官方核。';}
+else if(ev<300){verdict='DO NOT OPEN / 不开';why='EV too low for deep work; file it. / EV太低，入档。';}
+else if(ev<1000){verdict='PROBE / 探';why='Time-boxed probe, 2h stop-loss, no signal = switch. / 限时探，2小时无信号换。';}
+else{verdict='DEEP-DIG CANDIDATE / 深挖候选';why='Still needs harm chain + dedup + hypothesis review. / 仍须危害链+去重+假设复核。';}
+let o=document.getElementById('out');o.style.display='block';
+o.innerHTML='<div class="big">EV $'+ev.toFixed(0)+' — '+verdict+'</div><p>amount = min('+parts.join(', ')+') = $'+amount+
+' × '+v('disc')+'<br>'+why+'</p>';}
+calc();
+</script></body></html>
