@@ -1,0 +1,4 @@
+program,face,official_link,verified_date,headline_usd,testable_tier_up_to_usd,period_cap_usd,reachable_pool_usd,amount_input_usd,discretion_discount,ev_input_usd,eligibility_gate,known_check,verdict,notes
+Example A (fictional),authenticated settings,https://example.com/rules,2026-12-25,50000,500,1000,,speculative,heavy,,pass,clear,do-not-open-deep,"sole discretion + no payout history; headline excluded"
+Example B (fictional),public API read endpoint,https://example.com/rules,2026-12-25,20000,2000,5000,10000,2000,0.7,1400,pass,clear,probe,"tier table + payout history on official page"
+,,,,,,,,,,,,,,
