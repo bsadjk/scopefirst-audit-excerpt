@@ -1,35 +1,78 @@
-# Authorized Bug Bounty Audit — Free Excerpt
+# Authorized Bug Bounty Audit Skills — Free Excerpt
+
+![License](https://img.shields.io/badge/excerpt-free%20with%20attribution-blue)
+![Scope](https://img.shields.io/badge/targets-authorized%20only-green)
+![Price](https://img.shields.io/badge/full%20pack-%2429-orange)
+![Files](https://img.shields.io/badge/full%20pack-12%20skills%20%2F%2021%20files-lightgrey)
 
 ![cover](assets/cover-white.png)
 
-**The eligibility gate + EV formula card** — the 10-minute check to run
-before deep work on any authorized bug bounty target.
+**Stop picking targets by headline bounty.** A program advertising
+"up to $50,000" tells you almost nothing — that number usually belongs to a
+tier you may never reach, on an asset you may not test, paid through a
+process you may not qualify for. This free excerpt gives you the 10-minute
+check to run before deep work: eligibility first, conservative EV second.
 
-- 📄 [Free excerpt (English)](FREE-EXCERPT.md)
-- 📄 [免费节选（中文）](FREE-EXCERPT-CN.md)
+> 停止按 headline 赏金选目标。深挖前先跑 10 分钟检查：资格门先行，
+> 保守 EV 其次。方法与模板，仅限已授权目标；不承诺收益。
 
-## Why
+## Quick start / 快速开始
 
-A program advertising "up to $50,000" tells you almost nothing. That number
-usually belongs to a tier you may never reach, on an asset you may not be
-allowed to test, paid through a process you may not qualify for.
+1. Read [FREE-EXCERPT.md](FREE-EXCERPT.md) / [中文节选](FREE-EXCERPT-CN.md)
+2. Run [scope three-checks](checklists/scope-three-checks.md) on your target
+3. Score it with [EV template CSV](templates/ev-scoring-template.csv)
+4. Draft with [report skeleton](templates/report-template.md)
+5. Sanity-check against [false positives & dedup](checklists/false-positives-known-dedup.md)
 
-This excerpt covers: eligibility first (12 questions), conservative EV
-scoring (`amount = min(testable-tier up-to, period cap, reachable pool)`),
-and the traps that waste weeks. The headline maximum never enters EV.
+## What's inside / 目录
 
-## Full pack
-
-12 skills, 21 files (Markdown + CSV + PDF, Chinese guide, 4 fillable sheets,
-2 worked examples). Methods and templates for **authorized targets only** —
-no tools, no target lists, no earnings promises.
-
-- Gumroad ($29): https://9840304329313.gumroad.com/l/uhjdtj
-- Ko-fi ($29): https://ko-fi.com/s/c393042738
-- 爱发电 (¥149): https://ifdian.net/a/scopefirstlabs
+```text
+.
+├── README.md                  <- you are here
+├── FREE-EXCERPT.md            eligibility gate + EV formula card (EN)
+├── FREE-EXCERPT-CN.md         资格门 + EV 公式卡（中文）
+├── FAQ.md                     bilingual FAQ / 双语常见问题
+├── checklists/
+│   ├── scope-three-checks.md          eligibility / known / harm chain
+│   └── false-positives-known-dedup.md classic FPs + root-cause dedup
+├── templates/
+│   ├── ev-scoring-template.csv        fillable EV worksheet + examples
+│   └── report-template.md             evidence report skeleton
+├── assets/                    cover / contents / workflow images
+└── LICENSE
+```
 
 ![contents](assets/img-white-contents.png)
 ![workflow](assets/img-white-workflow.png)
+
+## Free vs full pack / 免费 vs 完整版
+
+| | Free excerpt | Full pack ($29) |
+|---|---|---|
+| Eligibility gate (12 Q) | ✅ | ✅ |
+| EV formula card | ✅ | ✅ + eight-gate worksheet |
+| Scope three-checks | ✅ | ✅ |
+| Report skeleton | ✅ | ✅ full evidence template |
+| EV CSV template | ✅ 1 sheet | ✅ 4 fillable CSVs |
+| False-positive / dedup list | ✅ | ✅ dedup + deployment verification |
+| Contract audit method | — | ✅ |
+| Web dual-account testing | — | ✅ |
+| Blind-test falsification | — | ✅ |
+| Recon cold faces | — | ✅ |
+| Triage follow-up / team QC | — | ✅ |
+| Worked examples | 1 mini | ✅ 2 end-to-end |
+| Chinese guide + PDF | excerpt only | ✅ 36-page PDF |
+
+## Get the full pack / 购买完整版
+
+12 skills, 21 files (Markdown + CSV + PDF). Methods and templates for
+**authorized targets only** — no tools, no target lists, no earnings promises.
+
+- **Getly ($29):** https://www.getly.store/product/authorized-bug-bounty-audit-skills-pack
+- **Gumroad ($29):** https://9840304329313.gumroad.com/l/uhjdtj
+- **Ko-fi ($29):** https://ko-fi.com/s/c393042738
+- **爱发电 (¥149):** https://ifdian.net/a/scopefirstlabs
+- **闲鱼 (¥149):** https://www.goofish.com/item?id=1108837299112
 
 ## License
 
