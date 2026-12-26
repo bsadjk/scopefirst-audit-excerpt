@@ -2,8 +2,8 @@
 
 ![License](https://img.shields.io/badge/excerpt-free%20with%20attribution-blue)
 ![Scope](https://img.shields.io/badge/targets-authorized%20only-green)
-![Price](https://img.shields.io/badge/full%20pack-%2429-orange)
-![Files](https://img.shields.io/badge/full%20pack-12%20skills%20%2F%2021%20files-lightgrey)
+![Price](https://img.shields.io/badge/full%20pack-v0.6%20%2479-orange)
+![Files](https://img.shields.io/badge/full%20pack-48%20skills%20%2B%203%20tools-lightgrey)
 
 ![cover](assets/cover-white.png)
 
@@ -38,6 +38,7 @@ check to run before deep work: eligibility first, conservative EV second.
 ├── templates/
 │   ├── ev-scoring-template.csv        fillable EV worksheet + examples
 │   └── report-template.md             evidence report skeleton
+├── ev-calculator.html         offline EV calculator (headline ignored)
 ├── assets/                    cover / contents / workflow images
 └── LICENSE
 ```
@@ -47,7 +48,7 @@ check to run before deep work: eligibility first, conservative EV second.
 
 ## Free vs full pack / 免费 vs 完整版
 
-| | Free excerpt | Full pack ($29) |
+| | Free excerpt | Full pack v0.6 ($79) |
 |---|---|---|
 | Eligibility gate (12 Q) | ✅ | ✅ |
 | EV formula card | ✅ | ✅ + eight-gate worksheet |
@@ -61,18 +62,20 @@ check to run before deep work: eligibility first, conservative EV second.
 | Recon cold faces | — | ✅ |
 | Triage follow-up / team QC | — | ✅ |
 | Worked examples | 1 mini | ✅ 2 end-to-end |
-| Chinese guide + PDF | excerpt only | ✅ 36-page PDF |
+| Chinese guide | excerpt only | ✅ full guide |
+| Technique modules (36) | — | ✅ 9 categories × 4 |
+| Offline tools | — | ✅ EV calc / dedup / self-check |
 
 ## Get the full pack / 购买完整版
 
-12 skills, 21 files (Markdown + CSV + PDF). Methods and templates for
-**authorized targets only** — no tools, no target lists, no earnings promises.
+48 installable skills + 3 offline tools (v0.6). Methods and templates for
+**authorized targets only** — no target lists, no earnings promises.
 
-- **Getly ($29):** https://www.getly.store/product/authorized-bug-bounty-audit-skills-pack
-- **Gumroad ($29):** https://9840304329313.gumroad.com/l/uhjdtj
-- **Ko-fi ($29):** https://ko-fi.com/s/c393042738
-- **爱发电 (¥149):** https://ifdian.net/a/scopefirstlabs
-- **闲鱼 (¥149):** https://www.goofish.com/item?id=1108837299112
+- **Getly ($79):** https://www.getly.store/product/authorized-bug-bounty-audit-skills-pack
+- **Gumroad ($79):** https://9840304329313.gumroad.com/l/uhjdtj
+- **Ko-fi ($79):** https://ko-fi.com/s/c393042738
+- **爱发电:** https://ifdian.net/a/scopefirstlabs
+- **闲鱼 (¥479):** https://www.goofish.com/item?id=1109187631623
 
 ## License
 
